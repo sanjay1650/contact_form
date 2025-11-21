@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Form</title>
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <div id="contact_form">
+            <form id="myForm">
+                <h2>Contact Us</h2>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter Your Name">
+                <p class="error" id="nameError"></p>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter Your Email">
+                <p class="error" id="emailError"></p>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message"
+                    placeholder="Entear a message"></textarea>
+                <p class="error" id="messageError"></p>
+
+                <input type="submit" value="Submit">
+                <p id="successMsg"></p>
+            </form>
+
+        </div>
+        <script src="./script.js"></script>
+    </body>
+</html>
